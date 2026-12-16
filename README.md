@@ -41,6 +41,22 @@ My current development work centres on Python, Django and web technologies, alon
 
 *Technical skills represent my current working and development areas. I distinguish hands-on learning and project practice from established professional experience.*
 
+## Verified Professional Impact
+
+Selected measurable outcomes from my professional experience:
+
+| Area | Verified CV indicator |
+|---|---:|
+| Multi-campus staff oversight | 90+ staff |
+| Learners supported across school operations | 800+ |
+| University outreach inquiry-to-application conversion | 35% |
+| Regional school and community partnerships | 15+ |
+| Education fairs and symposiums represented annually | 12+ |
+| Co-curricular and athletics participation growth | 40% over four years |
+| Local and international excursions and national festival delegations | 100+ |
+
+These figures describe professional delivery and outreach experience. They are not software product ratings or customer reviews.
+
 ## Featured Development Projects
 
 ### Taraji Pop City
@@ -78,7 +94,7 @@ A demo-environment research project exploring rule-based market scanning and tec
 
 **Status:** Research and development. The project is configured for demo use, with live-account operation disabled and no live order execution. Backtesting to date has produced negative results; this project is educational research and is not presented as profitable or suitable for live trading.
 
-More detail is available in [PROJECTS.md](PROJECTS.md).
+More detail, project scope, development status, research findings and limitations are documented in [PROJECTS.md](PROJECTS.md).
 
 ## Professional Experience Relevant to Technology and Delivery
 
@@ -99,6 +115,13 @@ These experiences inform my interest in building software that is useful, unders
 - Software Development Programme (2025).
 - Bachelor of Technology Education, The Open University of Kenya — in progress.
 - Diploma in Education (Arts), University of Eldoret.
+
+## Project Quality and Transparency
+
+I aim to present project work with clear scope, reproducible setup instructions, documented dependencies, evidence of working features, testing notes and known limitations. Planned functionality is identified as planned; experimental results are not represented as production performance.
+
+- [Project portfolio and development notes](PROJECTS.md)
+- [Security policy and vulnerability reporting](SECURITY.md)
 
 ## Development Approach
 

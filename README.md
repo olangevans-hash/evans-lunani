@@ -87,7 +87,7 @@ My wider professional background contributes practical strengths to the way I pl
 - **Operations and programme coordination:** Coordinated multi-campus activities and operational schedules, including oversight of 90+ staff supporting more than 800 learners.
 - **Process and resource management:** Worked with budgets, stock and asset accountability, facilities, transport coordination, administrative controls and safety processes.
 - **Partnerships and stakeholder engagement:** Developed relationships with schools, community organisations, corporate partners, vendors, parents and public institutions.
-- **Outreach and performance tracking:** Built applicant-tracking dashboards and reporting workflows to support outreach monitoring, intake forecasting and resource allocation.
+- **Outreach and performance tracking:** Built applicant-tracking dashboards and reporting workflows to support outreach monitoring, intake forecasting and resource allocation. Current university outreach work includes a 35% inquiry-to-application conversion rate, partnerships with 15+ schools and community organisations, and representation at 12+ education fairs and symposiums annually.
 - **Communication and content delivery:** Presented educational broadcasts for KICD EDU TV and Kenyatta University Television, and supported the preparation and validation of educational content.
 - **Regulatory and corporate documentation:** Undertook project-based translation of legal and corporate regulatory documents for the National Treasury and TotalEnergies Marketing Kenya, working to defined accuracy, confidentiality and deadline requirements.
 

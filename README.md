@@ -116,6 +116,15 @@ These experiences inform my interest in building software that is useful, unders
 - Bachelor of Technology Education, The Open University of Kenya — in progress.
 - Diploma in Education (Arts), University of Eldoret.
 
+## Repository Resources
+
+- [Prepared GitHub profile README](PROFILE_README.md) — ready to publish in the special profile repository.
+- [Project portfolio](PROJECTS.md) — scope, status, technology and research notes.
+- [Project submission template](docs/PROJECT_SUBMISSION_TEMPLATE.md) — consistent documentation for future repositories.
+- [Release checklist](docs/RELEASE_CHECKLIST.md) — quality, security and release-readiness checks.
+- [Contribution guide](CONTRIBUTING.md) — documentation and contribution standards.
+- [Security policy](SECURITY.md) — responsible vulnerability reporting.
+
 ## Project Quality and Transparency
 
 I aim to present project work with clear scope, reproducible setup instructions, documented dependencies, evidence of working features, testing notes and known limitations. Planned functionality is identified as planned; experimental results are not represented as production performance.

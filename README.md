@@ -1,17 +1,19 @@
 <!--
 Repository: evans-lunani
-Purpose: Professional portfolio and developer profile
+Purpose: Professional GitHub portfolio and developer profile
 -->
 
 <div align="center">
 
 # EVANS MASIBAI LUNANI
 
-### Software Development · Digital Solutions · Programme & Operations Experience
+### Software Development | Digital Solutions | Operations & Programme Leadership
 
-**Building practical digital products through software development, structured problem-solving and continuous learning.**
+**Developing practical digital solutions informed by more than a decade of experience in operations, programme delivery, partnerships and stakeholder engagement.**
 
-[LinkedIn](https://www.linkedin.com/in/evans-lunani-33ba011b8/) · [Email](mailto:olangevans@gmail.com) · [GitHub](https://github.com/olangevans-hash)
+Nairobi, Kenya
+
+[LinkedIn](https://www.linkedin.com/in/lunani-m-evans-33ba011b8/) · [Email](mailto:olangevans@gmail.com) · [GitHub](https://github.com/olangevans-hash)
 
 </div>
 
@@ -19,96 +21,113 @@ Purpose: Professional portfolio and developer profile
 
 ## Professional Profile
 
-I am a Nairobi-based professional developing practical software and digital solutions, with a broader background in programme coordination, education, stakeholder engagement and operations.
+I am a Nairobi-based operations and programme professional building capability in software development and practical digital solutions. I bring over 10 years of experience coordinating multi-site programmes, supervising teams, administering budgets and resources, developing institutional relationships, and delivering services across education, public-sector and corporate environments.
 
-My current technical work focuses on Python, Django and web application development. I build projects to strengthen my engineering practice, explore real-world workflows and develop a disciplined approach to software design, implementation, testing and documentation.
+My professional experience has shaped a user- and delivery-focused approach to technology. I am interested in how well-designed digital systems can improve workflows, organise information, support decision-making and make services more accessible. I apply this perspective to my software development projects, combining structured problem-solving, practical planning, iterative implementation and clear documentation.
 
-I bring a user-focused perspective to technology: understanding the problem, organising the requirements, building a workable solution and communicating it clearly.
+My current development work centres on Python, Django and web technologies, alongside continued learning in software engineering, version control, application design and deployment.
 
 ## Technical Focus
 
-| Area | Technologies and tools |
+| Area | Current tools and areas of practice |
 |---|---|
 | Programming | Python, JavaScript |
 | Web development | Django, HTML, CSS |
-| Development tools | Visual Studio Code, Git, GitHub |
-| Data and automation | Python-based scripting and automation |
-| AI-assisted workflows | AI development and productivity tools |
-| Learning focus | Software engineering, application architecture, testing and deployment |
+| Development environment | Visual Studio Code |
+| Version control | Git, GitHub |
+| Data and productivity | Google Workspace, Microsoft Office, spreadsheets and reporting dashboards |
+| Business systems | Mzizi School ERP and applicant-tracking workflows |
+| AI-enabled work | AI tools for research, productivity, development support and structured information synthesis |
 
-*This section reflects my current working and learning areas; it is not a claim of equal professional proficiency across every technology.*
+*Technical skills represent my current working and development areas. I distinguish hands-on learning and project practice from established professional experience.*
 
-## Featured Projects
+## Featured Development Projects
 
-### 1. Taraji Pop City
-**Django · Python · E-commerce**
+### Taraji Pop City
+**Python · Django · E-commerce**
 
-A developing e-commerce application focused on presenting products, managing product variations and supporting a straightforward customer purchasing journey.
+A developing e-commerce application focused on a structured product catalogue, product variations and a straightforward customer purchasing journey.
 
-- Django-based application development.
-- Product catalogue and variant structure.
-- Shopping experience planning, including M-Pesa and cash-on-delivery considerations.
-- Brand-led interface and responsive presentation.
-
-**Status:** In development.
-
-### 2. Ishara Football Academy
-**Django · Python · Web application**
-
-A web platform concept for a Kenyan football academy serving young players. The project is intended to establish a clear digital presence and provide a foundation for communicating the academy's programmes and services.
-
-- Django project structure and application setup.
-- Brand direction and user-facing content.
-- Focus on a clear, professional experience for parents and prospective players.
+- Django application development and project structure.
+- Product catalogue and variant modelling.
+- Storefront design and customer experience.
+- Payment-flow planning, including M-Pesa and cash on delivery.
 
 **Status:** In development.
 
-### 3. TarajiFX Sentinel
-**Python · MetaTrader 5 · Financial market research**
+### Ishara Football Academy
+**Python · Django · Web application**
 
-A demo-account research project exploring rule-based market scanning and technical indicators.
+A developing digital platform for a Kenyan football academy serving young players.
+
+- Django project foundation and application setup.
+- Academy identity, content structure and information architecture.
+- A professional, accessible online experience for parents and prospective players.
+
+**Status:** In development.
+
+### TarajiFX Sentinel
+**Python · MetaTrader 5 · Technical analysis research**
+
+A demo-environment research project exploring rule-based market scanning and technical indicators.
 
 - Python integration with MetaTrader 5.
-- Indicator-based market analysis using EMA, RSI and ATR.
-- Spread filters, signal scoring and scan scheduling.
-- Demo-only configuration; automated live trading is disabled.
+- EMA, RSI and ATR indicator-based analysis.
+- Spread filtering, signal scoring and scheduled scanning.
+- Research backtesting and review of system limitations.
 
-This is an experimental learning project. Backtesting to date has been negative, and the system is not presented as profitable or suitable for live trading.
+**Status:** Research and development. The project is configured for demo use, with live-account operation disabled and no live order execution. Backtesting to date has produced negative results; this project is educational research and is not presented as profitable or suitable for live trading.
 
-**Status:** Research and development.
+More detail is available in [PROJECTS.md](PROJECTS.md).
 
-## How I Approach Projects
+## Professional Experience Relevant to Technology and Delivery
 
-1. **Define the problem** — identify the user, need and intended outcome.
-2. **Plan the solution** — organise requirements, workflows and scope.
-3. **Build iteratively** — implement manageable components and improve them.
-4. **Validate** — test behaviour, review limitations and correct issues.
-5. **Document** — make the work understandable and maintainable.
+My wider professional background contributes practical strengths to the way I plan and develop digital products:
 
-## Professional Strengths
+- **Operations and programme coordination:** Coordinated multi-campus activities and operational schedules, including oversight of 90+ staff supporting more than 800 learners.
+- **Process and resource management:** Worked with budgets, stock and asset accountability, facilities, transport coordination, administrative controls and safety processes.
+- **Partnerships and stakeholder engagement:** Developed relationships with schools, community organisations, corporate partners, vendors, parents and public institutions.
+- **Outreach and performance tracking:** Built applicant-tracking dashboards and reporting workflows to support outreach monitoring, intake forecasting and resource allocation.
+- **Communication and content delivery:** Presented educational broadcasts for KICD EDU TV and Kenyatta University Television, and supported the preparation and validation of educational content.
+- **Regulatory and corporate documentation:** Undertook project-based translation of legal and corporate regulatory documents for the National Treasury and TotalEnergies Marketing Kenya, working to defined accuracy, confidentiality and deadline requirements.
 
-Alongside my technical development, I bring experience in programme coordination, team and stakeholder engagement, communication, training, event coordination and operational planning. These capabilities inform how I approach requirements, users and delivery.
+These experiences inform my interest in building software that is useful, understandable and grounded in real operational needs.
 
-## Current Development Priorities
+## Selected Professional Credentials
 
-- Strengthening Python and Django application development.
+- Google Project Management Professional Certificate (2026).
+- Software Development Programme (2025).
+- Bachelor of Technology Education, The Open University of Kenya — in progress.
+- Diploma in Education (Arts), University of Eldoret.
+
+## Development Approach
+
+1. Understand the problem, intended users and expected outcome.
+2. Define requirements and organise the work into manageable stages.
+3. Build incrementally and keep the implementation understandable.
+4. Test functionality, review limitations and improve the solution.
+5. Document setup, usage and important technical decisions.
+
+## Current Learning Priorities
+
+- Strengthening Python and Django development.
 - Improving JavaScript, HTML and CSS implementation.
-- Building reliable, maintainable web applications.
-- Practising Git workflows, testing and deployment.
-- Improving software documentation and project presentation.
+- Building maintainable web applications and reliable workflows.
+- Practising Git-based collaboration, testing and deployment.
+- Improving technical documentation and project presentation.
 
 ## Contact
 
-I welcome professional conversations, collaboration and constructive feedback on practical software projects.
+I welcome constructive feedback, professional connections and collaboration on practical software and digital solution projects.
 
 - **Email:** [olangevans@gmail.com](mailto:olangevans@gmail.com)
-- **LinkedIn:** [linkedin.com/in/evans-lunani-33ba011b8](https://www.linkedin.com/in/evans-lunani-33ba011b8/)
+- **LinkedIn:** [linkedin.com/in/lunani-m-evans-33ba011b8](https://www.linkedin.com/in/lunani-m-evans-33ba011b8/)
 - **GitHub:** [github.com/olangevans-hash](https://github.com/olangevans-hash)
 
 ---
 
 <div align="center">
 
-*Based in Nairobi, Kenya · Open to learning, collaboration and opportunities in software and digital solutions.*
+*Nairobi, Kenya · Software development and digital solutions · Operations and programme delivery*
 
 </div>

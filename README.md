@@ -163,3 +163,25 @@ I welcome constructive feedback, professional connections and collaboration on p
 *Nairobi, Kenya · Software development and digital solutions · Operations and programme delivery*
 
 </div>
+
+
+## Official Personal Brand Colours
+
+The portfolio uses a consistent four-colour identity:
+
+| Colour | Hex | Role |
+|---|---|---|
+| Burgundy | `#650D24` | Primary brand colour |
+| Deep Burgundy | `#4A1428` | Dark emphasis and contrast |
+| Cream | `#FFF1DC` | Light brand background |
+| Deep Cream | `#F4EFE6` | Secondary light surface |
+
+<div align="center">
+
+![Burgundy](https://img.shields.io/badge/Burgundy-%23650D24?style=for-the-badge&labelColor=650D24)
+![Deep Burgundy](https://img.shields.io/badge/Deep_Burgundy-%234A1428?style=for-the-badge&labelColor=4A1428)
+![Cream](https://img.shields.io/badge/Cream-%23FFF1DC?style=for-the-badge&labelColor=FFF1DC&color=FFF1DC)
+![Deep Cream](https://img.shields.io/badge/Deep_Cream-%23F4EFE6?style=for-the-badge&labelColor=F4EFE6&color=F4EFE6)
+
+</div>
+
